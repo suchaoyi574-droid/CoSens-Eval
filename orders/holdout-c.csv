@@ -1,0 +1,4 @@
+line_id,rev,sku,ordered,received,status
+L1,10,JADE,10,7,OPEN
+L1,9,JADE,10,7,OPEN
+L2,1,JADE,8,7,OPEN

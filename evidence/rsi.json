@@ -1,0 +1,65 @@
+{
+  "run_suffix": "41d9fa",
+  "candidate_suffix": "1f0130",
+  "submitted_utc": "2026-12-12T04:45:34.770Z",
+  "submission_sha256": "322a59e84bb042144d9c9d23c89d85d5afc34bfad915ed36d6900c07c48c1839",
+  "recheck": {
+    "time": "2026-12-12T04:48:53.942Z",
+    "status": "failed",
+    "progress": 55,
+    "error": {
+      "code": "execution_failed",
+      "stage": "evaluate",
+      "type": "RecipeRemoteError"
+    },
+    "publication": "staged",
+    "active": null,
+    "archived": false,
+    "test": [
+      [
+        "passed",
+        1
+      ]
+    ]
+  },
+  "top_level_result": null,
+  "replay": {
+    "round": 1,
+    "status": "passed",
+    "score": 1,
+    "sha256": "2a7e9394bbfea4fa4ae1f1cbaf2dfd0107f39ed1b3578ccda78da92a6d47deb9",
+    "artifact_size": 20,
+    "criteria": [
+      {
+        "criterion_id": "latest_rev_per_line",
+        "status": "unverified",
+        "score": null
+      },
+      {
+        "criterion_id": "drop_cancelled",
+        "status": "unverified",
+        "score": null
+      },
+      {
+        "criterion_id": "row_shortage",
+        "status": "unverified",
+        "score": null
+      },
+      {
+        "criterion_id": "sum_per_sku",
+        "status": "verified",
+        "score": 1
+      },
+      {
+        "criterion_id": "output_format_sorted",
+        "status": "verified",
+        "score": 1
+      },
+      {
+        "criterion_id": "keep_valid_zero",
+        "status": "unverified",
+        "score": null
+      }
+    ]
+  }
+}

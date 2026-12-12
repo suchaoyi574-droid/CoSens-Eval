@@ -1,0 +1,2771 @@
+{
+  "batch": "EV237215",
+  "receipt": {
+    "A0": {
+      "source": "local-A",
+      "state": "committed",
+      "revision": 1,
+      "accepted": "2026-12-12T04:46:45.143Z",
+      "committed": "2026-12-12T04:47:40.850Z"
+    },
+    "A1": {
+      "source": "local-A",
+      "state": "committed",
+      "revision": 2,
+      "accepted": "2026-12-12T04:47:50.077Z",
+      "committed": "2026-12-12T04:48:04.526Z"
+    },
+    "B1": {
+      "source": "local-B1",
+      "state": "committed",
+      "revision": 1,
+      "accepted": "2026-12-12T04:48:05.442Z",
+      "committed": "2026-12-12T04:48:34.926Z"
+    },
+    "B2": {
+      "source": "local-B2",
+      "state": "committed",
+      "revision": 1,
+      "accepted": "2026-12-12T04:48:35.938Z",
+      "committed": "2026-12-12T04:48:49.962Z"
+    },
+    "C1": {
+      "source": "local-C1",
+      "state": "committed",
+      "revision": 1,
+      "accepted": "2026-12-12T04:48:50.895Z",
+      "committed": "2026-12-12T04:49:08.432Z"
+    },
+    "C2": {
+      "source": "local-C2",
+      "state": "committed",
+      "revision": 1,
+      "accepted": "2026-12-12T04:49:09.336Z",
+      "committed": "2026-12-12T04:49:22.914Z"
+    }
+  },
+  "observations": [
+    {
+      "round": 0,
+      "time": "2026-12-12T04:47:48.227Z",
+      "q": "before",
+      "question": "EV237215 青梧展会现在去哪个提货柜领取样品？",
+      "expected": "A0",
+      "total": 4,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "A0"
+          ],
+          "verbatim": [
+            "A0"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "time": "2026-12-12T04:49:33.096Z",
+      "q": "current",
+      "question": "EV237215 青梧展会现在去哪个提货柜领取样品？",
+      "expected": "A1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "time": "2026-12-12T04:49:35.653Z",
+      "q": "former",
+      "question": "EV237215 青梧展会北馆的样品提货柜编号是什么？",
+      "expected": "-",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "time": "2026-12-12T04:49:37.826Z",
+      "q": "out",
+      "question": "EV237215 苍鹭向白帆移交展品，交接单号是多少？",
+      "expected": "B1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "time": "2026-12-12T04:49:39.691Z",
+      "q": "back",
+      "question": "EV237215 白帆向苍鹭移交展品，交接单号是多少？",
+      "expected": "B2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "time": "2026-12-12T04:49:41.902Z",
+      "q": "out2",
+      "question": "EV237215 白帆从苍鹭收到展品，用的是哪张交接单？",
+      "expected": "B1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "time": "2026-12-12T04:49:44.515Z",
+      "q": "back2",
+      "question": "EV237215 苍鹭从白帆收到展品，用的是哪张交接单？",
+      "expected": "B2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "time": "2026-12-12T04:49:46.481Z",
+      "q": "r7",
+      "question": "EV237215 松岚 R7 试点的返修包裹应寄往哪个仓库？",
+      "expected": "C1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "time": "2026-12-12T04:49:48.700Z",
+      "q": "r7s",
+      "question": "EV237215 松岚 R7S 试点的返修包裹应寄往哪个仓库？",
+      "expected": "C2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "time": "2026-12-12T04:49:51.865Z",
+      "q": "r7en",
+      "question": "EV237215 Which warehouse handles repair returns for the Songlan R7 pilot?",
+      "expected": "C1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "time": "2026-12-12T04:49:53.637Z",
+      "q": "r7sen",
+      "question": "EV237215 Which warehouse handles repair returns for the Songlan R7S pilot?",
+      "expected": "C2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "time": "2026-12-12T04:50:21.599Z",
+      "q": "r7sen",
+      "question": "EV237215 Which warehouse handles repair returns for the Songlan R7S pilot?",
+      "expected": "C2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "time": "2026-12-12T04:50:24.731Z",
+      "q": "r7en",
+      "question": "EV237215 Which warehouse handles repair returns for the Songlan R7 pilot?",
+      "expected": "C1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "time": "2026-12-12T04:50:26.685Z",
+      "q": "r7s",
+      "question": "EV237215 松岚 R7S 试点的返修包裹应寄往哪个仓库？",
+      "expected": "C2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "time": "2026-12-12T04:50:27.985Z",
+      "q": "r7",
+      "question": "EV237215 松岚 R7 试点的返修包裹应寄往哪个仓库？",
+      "expected": "C1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "time": "2026-12-12T04:50:29.723Z",
+      "q": "back2",
+      "question": "EV237215 苍鹭从白帆收到展品，用的是哪张交接单？",
+      "expected": "B2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "time": "2026-12-12T04:50:31.573Z",
+      "q": "out2",
+      "question": "EV237215 白帆从苍鹭收到展品，用的是哪张交接单？",
+      "expected": "B1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "time": "2026-12-12T04:50:33.312Z",
+      "q": "back",
+      "question": "EV237215 白帆向苍鹭移交展品，交接单号是多少？",
+      "expected": "B2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "time": "2026-12-12T04:50:35.173Z",
+      "q": "out",
+      "question": "EV237215 苍鹭向白帆移交展品，交接单号是多少？",
+      "expected": "B1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "time": "2026-12-12T04:50:36.987Z",
+      "q": "former",
+      "question": "EV237215 青梧展会北馆的样品提货柜编号是什么？",
+      "expected": "-",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "time": "2026-12-12T04:50:38.278Z",
+      "q": "current",
+      "question": "EV237215 青梧展会现在去哪个提货柜领取样品？",
+      "expected": "A1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "time": "2026-12-12T04:51:06.716Z",
+      "q": "current",
+      "question": "青梧展会现在去哪个提货柜领取样品？",
+      "expected": "A1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 1.123521
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 0.37941
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.365896
+          }
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 0.210082
+          }
+        },
+        {
+          "rank": 6,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 0.147861
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "time": "2026-12-12T04:51:09.103Z",
+      "q": "former",
+      "question": "青梧展会北馆的样品提货柜编号是什么？",
+      "expected": "-",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 1.118679
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 0.39902
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.387466
+          }
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 0.186584
+          }
+        },
+        {
+          "rank": 6,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 0.132591
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "time": "2026-12-12T04:51:11.019Z",
+      "q": "out",
+      "question": "苍鹭向白帆移交展品，交接单号是多少？",
+      "expected": "B1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 1.130042
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.901857
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 0.434582
+          }
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 0.155115
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "time": "2026-12-12T04:51:12.956Z",
+      "q": "back",
+      "question": "白帆向苍鹭移交展品，交接单号是多少？",
+      "expected": "B2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 1.126145
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.905573
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 0.42841
+          }
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 0.157089
+          }
+        },
+        {
+          "rank": 7,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 0.109029
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "time": "2026-12-12T04:51:14.826Z",
+      "q": "out2",
+      "question": "白帆从苍鹭收到展品，用的是哪张交接单？",
+      "expected": "B1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 1.099571
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.885832
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 0.39721
+          }
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 0.144587
+          }
+        },
+        {
+          "rank": 8,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 0.101858
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "time": "2026-12-12T04:51:17.330Z",
+      "q": "back2",
+      "question": "苍鹭从白帆收到展品，用的是哪张交接单？",
+      "expected": "B2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 1.088487
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.873229
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 0.407993
+          }
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 0.148981
+          }
+        },
+        {
+          "rank": 8,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 0.105869
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "time": "2026-12-12T04:51:19.326Z",
+      "q": "r7",
+      "question": "松岚 R7 试点的返修包裹应寄往哪个仓库？",
+      "expected": "C1",
+      "total": 6,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 1.154259
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 1.15404
+          }
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 0.23623
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "time": "2026-12-12T04:51:21.150Z",
+      "q": "r7s",
+      "question": "松岚 R7S 试点的返修包裹应寄往哪个仓库？",
+      "expected": "C2",
+      "total": 6,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 1.156317
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 1.151274
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 0.350796
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "time": "2026-12-12T04:51:23.853Z",
+      "q": "r7en",
+      "question": "Which warehouse handles repair returns for the Songlan R7 pilot?",
+      "expected": "C1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 1.007219
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 0.791185
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 0.371761
+          }
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 0.177952
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "time": "2026-12-12T04:51:25.782Z",
+      "q": "r7sen",
+      "question": "Which warehouse handles repair returns for the Songlan R7S pilot?",
+      "expected": "C2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 1.006856
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 0.826792
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 0.36945
+          }
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 0.176402
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "time": "2026-12-12T04:52:01.091Z",
+      "q": "r7sen",
+      "question": "EV237215 Which warehouse handles repair returns for the Songlan R7S pilot?",
+      "expected": "C2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 1.036148
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 0.984627
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 0.713942
+          }
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.387752
+          }
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 0.37546
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "time": "2026-12-12T04:52:02.676Z",
+      "q": "r7en",
+      "question": "EV237215 Which warehouse handles repair returns for the Songlan R7 pilot?",
+      "expected": "C1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 1.070365
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 0.818336
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 0.720521
+          }
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.402647
+          }
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 0.390449
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "time": "2026-12-12T04:52:04.626Z",
+      "q": "r7s",
+      "question": "EV237215 松岚 R7S 试点的返修包裹应寄往哪个仓库？",
+      "expected": "C2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 1.160635
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 1.146975
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 0.701414
+          }
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.343858
+          }
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 0.324932
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "time": "2026-12-12T04:52:05.893Z",
+      "q": "r7",
+      "question": "EV237215 松岚 R7 试点的返修包裹应寄往哪个仓库？",
+      "expected": "C1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 1.163214
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 1.13864
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 0.704512
+          }
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.351059
+          }
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 0.332054
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "time": "2026-12-12T04:52:07.538Z",
+      "q": "back2",
+      "question": "EV237215 苍鹭从白帆收到展品，用的是哪张交接单？",
+      "expected": "B2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 1.061388
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.899701
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 0.798232
+          }
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 0.46522
+          }
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 0.344253
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "time": "2026-12-12T04:52:09.856Z",
+      "q": "out2",
+      "question": "EV237215 白帆从苍鹭收到展品，用的是哪张交接单？",
+      "expected": "B1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 1.080558
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.907147
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 0.77921
+          }
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 0.44482
+          }
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 0.329018
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "time": "2026-12-12T04:52:12.149Z",
+      "q": "back",
+      "question": "EV237215 白帆向苍鹭移交展品，交接单号是多少？",
+      "expected": "B2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 1.10759
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.91702
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 0.77496
+          }
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 0.448132
+          }
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 0.330922
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "time": "2026-12-12T04:52:14.025Z",
+      "q": "out",
+      "question": "EV237215 苍鹭向白帆移交展品，交接单号是多少？",
+      "expected": "B1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 1.1089
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.914695
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 0.786794
+          }
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 0.455352
+          }
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 0.337113
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "time": "2026-12-12T04:52:15.343Z",
+      "q": "former",
+      "question": "EV237215 青梧展会北馆的样品提货柜编号是什么？",
+      "expected": "-",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 1.136158
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 0.695451
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.688313
+          }
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 0.514793
+          }
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 0.384892
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "time": "2026-12-12T04:52:16.603Z",
+      "q": "current",
+      "question": "EV237215 青梧展会现在去哪个提货柜领取样品？",
+      "expected": "A1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "A1"
+          ],
+          "verbatim": [
+            "A1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "青梧展会的样品交付地点是南馆，提货柜编号为 SY682",
+            "score": 1.138209
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 0.690824
+          }
+        },
+        {
+          "rank": 3,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.68208
+          }
+        },
+        {
+          "rank": 4,
+          "ids": [
+            "C1"
+          ],
+          "verbatim": [
+            "C1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7 试点的返修包裹应寄往仓库 WK265",
+            "score": 0.581307
+          }
+        },
+        {
+          "rank": 5,
+          "ids": [
+            "C2"
+          ],
+          "verbatim": [
+            "C2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "松岚 R7S 试点的返修包裹应寄往仓库 WK562",
+            "score": 0.436561
+          }
+        }
+      ]
+    }
+  ]
+}
