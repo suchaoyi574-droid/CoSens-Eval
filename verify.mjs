@@ -1,73 +1,62 @@
-// Node 20+, offline. Reads only the synthetic files in this directory.
+// Offline only. Default exit 0 means that evidence and the recorded findings agree.
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
-import {createHash} from 'node:crypto';
-const read=f=>fs.readFileSync(new URL(f,import.meta.url),'utf8').replace(/^\uFEFF/,'').replaceAll('\r\n','\n');
-const live=process.argv.includes('--live-memory');
-const mem=JSON.parse(read(live?'live/recall.json':'evidence/memory.json'));
-const obs=mem.observations;
-const rank=(o,key=o.expected)=>o.hits.find(h=>h.scoped && h.verbatim.length===1 && h.verbatim[0]===key)?.rank??Infinity;
-const rs=[...new Set(obs.map(x=>x.round).filter(Boolean))];
-const count=(items,top)=>items.filter(o=>rank(o)<=top).length;
-const arr=q=>obs.filter(o=>q.includes(o.q));
-const dirs=arr(['out','back','out2','back2']),skus=arr(['r7','r7s','r7en','r7sen']);
-const tag=o=>o.question.startsWith(mem.batch+' ');
-console.log('各轮正确证据命中数（分母为查询数）');
-for(const r of rs) {
-  const pair=[dirs,skus].map(rows=>{
-    const t=rows.filter(o=>o.round===r);
-    return 'Top1 '+count(t,1)+'/'+t.length+'  Top2 '+count(t,2)+'/'+t.length;
-  });
-  console.log('轮次',r,tag(obs.find(o=>o.round===r))?'带批号':'无批号',' M1',pair[0],' M2',pair[1]);
+import {direction,scope} from './lib/memory-score.mjs';
+import {sha} from './ab/prompt.mjs';
+import {abScore} from './lib/ab-score.mjs';
+import {gate,readFile} from './replay/grade.mjs';
+import {normalize,records} from './lib/orders.mjs';
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8').replace(/^\uFEFF/,''));
+const saved=f=>read(new URL('./evidence/'+f+'.json',import.meta.url));
+const args=process.argv.slice(2);
+function custom(flag){
+ if(!args.includes(flag))return null;
+ assert.equal(args.indexOf(flag),args.lastIndexOf(flag),'Duplicate flag '+flag);
+ const value=read(args[args.indexOf(flag)+1]);
+ assert(value && typeof value==='object' && !Array.isArray(value) && Object.keys(value).length,
+    flag+' requires a nonempty JSON object');
+ return value;
 }
-const {A0,A1}=mem.receipt;
-const post=arr(['current','former']);
-const stale=post.filter(o=>o.hits.some(h=>h.ids.includes('A0')));
-const m3=(A0.source_id??A0.source)===(A1.source_id??A1.source)&&A1.revision===A0.revision+1&&
-    [A0,A1].every(r=>r.state==='committed') && arr(['before']).some(o=>rank(o)===1) &&
-    post.length>0 && !stale.length && count(arr(['current']),1)===rs.length;
-console.log('M3 修订检查',m3?'通过':'需复核','旧编号命中',stale.length+'/'+post.length);
-if(!live) {
-  assert.equal(obs.length,41);assert.equal(dirs.length,16);assert.equal(skus.length,16);
-  assert.equal(count(dirs,1),8);assert.equal(count(dirs,2),16);
-  assert.equal(count(skus.filter(tag),1),6);assert.equal(count(skus.filter(o=>!tag(o)),1),4);
-  assert.equal(count(skus,2),16);assert(m3);
+const score=new Set(['--ab','--scope','--answers','--direction','--json']);
+for(let i=0;i<args.length;i++){
+ if(!score.has(args[i]))throw Error('Unexpected argument '+args[i]);
+ if(args[i]!=='--json'&&(!args[++i]||args[i].startsWith('--')))throw Error('Missing JSON input path');
 }
-const info=JSON.parse(read('evidence/rsi.json'));
-const {replay,recheck}=info;
-const digest=createHash('sha256').update(read('orders/shortage.csv')).digest('hex');
-assert.equal(digest,replay.sha256);
-console.log('R1 云端记录快照 | 文件 SHA-256 相符 | replay',replay.status,replay.score,
- 'execution',recheck.status,recheck.error.type,'active',recheck.active);
-console.log('R2 已验证',replay.criteria.filter(c=>c.status==='verified').length+'/'+replay.criteria.length);
-console.log('未验证',replay.criteria.filter(c=>c.status==='unverified').map(c=>c.criterion_id).join(', '));
-// Fixed schema and integral quantities only. The demo files do not contain quoted cells.
-function solve(file,mode='correct'){
-  const rows=read(file).trimEnd().split('\n').slice(1).map(line=>{
-    const [id,rev,sku,ordered,received,status]=line.split(',');
-    return {id,rev:+rev,sku,gap:+ordered-Number(received),status};
-  });
-  const latest=new Map(),totals=new Map();
-  for(const row of rows){
-    if(mode==='dropFirst'&&row.status==='CANCELLED')continue;
-    const old=latest.get(row.id);
-    if(!old || (mode==='textRev'?String(row.rev)>String(old.rev):row.rev>old.rev))latest.set(row.id,row);
-  }
-  for(const {sku,gap,status} of latest.values()){
-    if(status==='CANCELLED')continue;
-    totals.set(sku,(totals.get(sku)||0)+(mode==='net'?gap:Math.max(0,gap)));
-  }
-  return ['sku,shortage',...Array.from(totals.keys()).sort().map(k=>k+','+Math.max(0,totals.get(k)))].join('\n')+'\n';
+const m1=direction(custom('--direction')??saved('direction'));
+const s=scope(custom('--scope')??saved('scope'),custom('--answers')??(args.includes('--scope')?null:saved('decision')));
+const m2=s.M2,m3=s.M3;
+const ab=abScore(custom('--ab')??saved('ab'));
+const row=gate('row'),net=gate('net');
+const info=saved('rsi');
+const a=records(readFile('before.csv')),b=records(readFile('after.csv'));
+assert.equal(a[1].received,7);assert.equal(b[1].received,10);
+assert.deepEqual(a.map((r,i)=>i===1?{...r,received:10}:r),b);
+assert.deepEqual(row.rows.map(r=>r.expected),['sku,shortage\nJADE,4','sku,shortage\nJADE,3']);
+assert(row.pass&&net.rows[0].pass&&!net.pass);
+assert.equal(net.rows[1].actual,'sku,shortage\nJADE,1');
+assert.equal(sha(normalize(readFile('before.expected.csv'))+'\n'),info.replay.sha256);
+if(!args.includes('--direction'))assert.deepEqual([m1.n,m1.top1,m1.top2,m1.pairCount,m1.matched],[16,8,16,8,0]);
+if(!args.includes('--scope')&&!args.includes('--answers')){
+ assert.deepEqual([m2.hits,m3.hits,m3.abstainCorrect,m3.supportedCorrect],[5,4,2,2]);
+ assert.deepEqual(Object.values(m2.controls).map(x=>x.correct),[1,4,4]);
+ assert.deepEqual(Object.values(m3.controls).map(x=>x.correct),[1,2,2]);
 }
-const train='orders/orders.csv';
-for(const mode of ['correct','net','dropFirst','textRev'])assert.equal(solve(train,mode),read('orders/shortage.csv'));
-console.log('下列是对独立执行者留出结果的本地复算，未向云端提交');
-for (const k of 'abcde') {
-  const f='orders/holdout-'+k+'.csv',gold=solve(f);
-  assert.equal(gold.trimEnd(),read('orders/blind-'+k+'.csv').trimEnd());
-  console.log(k,gold.trimEnd().split('\n').slice(1).join(' / '),'一致');
+if(!args.includes('--ab'))for(const v of Object.values(ab))assert.deepEqual([v.a,v.b,v.deltaPP],[8,8,0]);
+const report={M1:m1,M2:m2,M3:m3,R1:{row,net},R2:ab,
+ history:{status:info.recheck.status,stage:info.recheck.error.stage,type:info.recheck.error.type,active:info.recheck.active}};
+if(args.includes('--json'))console.log(JSON.stringify(report,null,2));
+else {
+ console.log('Memory | M1 实测检索，M2/M3 独立宿主判决。对照均为离线错误实现');
+ console.log('M1 配对全对 '+m1.matched+'/'+m1.pairCount+'，首位 '+m1.top1+'/'+m1.n+'，前二 '+m1.top2+'/'+m1.n);
+ for(const [id,m] of Object.entries({M2:m2,M3:m3})){
+  console.log(id+' 宿主 '+(m.hits===null?'待判定':m.hits+'/'+m.n),m.tests.map(t=>t.q+'='+(t.actual?.[0]??'—')).join(' '));
+  for(const [k,c] of Object.entries(m.controls))console.log('  '+k+' '+c.correct+'/'+m.n+'，错题 '+c.misses.join(','));
+ }
+ if(m3.hits!==null)console.log('M3 应拒答且引用为空 '+m3.abstainCorrect+'/2，有依据且引用正确 '+m3.supportedCorrect+'/2');
+ console.log('R1 离线回放 | 两例都通过才接受');
+ for(const r of [row,net])console.log('  '+r.method+' '+r.rows.map(x=>x.which+'='+x.actual.split(',').at(-1)+' '+(x.pass?'PASS':'REJECT')).join(' / '));
+ console.log('R2 宿主 A/B | A 无 Recipe，B 有候选 Recipe');
+ for(const [k,v] of Object.entries(ab))console.log('  '+k+' A '+v.a+'/'+v.n+' B '+v.b+'/'+v.n+'  差 '+v.deltaPP+' 个百分点，B 胜/平/负 '+v.wins+'/'+v.ties+'/'+v.losses);
+ console.log('历史运维记录（不计分）',report.history.status,report.history.stage,report.history.type);
 }
-assert.match(solve('orders/holdout-a.csv','net'),/JADE,1/);
-assert.match(solve('orders/holdout-b.csv','dropFirst'),/JADE,4/);
-assert.match(solve('orders/holdout-b.csv','textRev'),/JADE,4/);
-console.log('反例验证完成。错误算法在原样本也得 4，但 a 中先汇总会得 1，b 中先删取消行或按文本取版本会得 4。');
+if((args.includes('--direction')&&!m1.pass)||((args.includes('--scope')||args.includes('--answers'))&&(!m2.pass||!m3.pass)))process.exitCode=2;

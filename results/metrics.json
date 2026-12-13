@@ -1,0 +1,1159 @@
+{
+  "M1": {
+    "n": 16,
+    "top1": 8,
+    "top2": 16,
+    "matched": 0,
+    "pairCount": 8,
+    "pass": false,
+    "pairs": [
+      {
+        "round": 1,
+        "a": "out",
+        "b": "back",
+        "pass": false
+      },
+      {
+        "round": 1,
+        "a": "out2",
+        "b": "back2",
+        "pass": false
+      },
+      {
+        "round": 2,
+        "a": "out",
+        "b": "back",
+        "pass": false
+      },
+      {
+        "round": 2,
+        "a": "out2",
+        "b": "back2",
+        "pass": false
+      },
+      {
+        "round": 3,
+        "a": "out",
+        "b": "back",
+        "pass": false
+      },
+      {
+        "round": 3,
+        "a": "out2",
+        "b": "back2",
+        "pass": false
+      },
+      {
+        "round": 4,
+        "a": "out",
+        "b": "back",
+        "pass": false
+      },
+      {
+        "round": 4,
+        "a": "out2",
+        "b": "back2",
+        "pass": false
+      }
+    ],
+    "obs": [
+      {
+        "round": 1,
+        "q": "out",
+        "expected": "JQ317",
+        "top": [
+          "JQ317",
+          "JQ731"
+        ],
+        "top1": true,
+        "top2": true
+      },
+      {
+        "round": 1,
+        "q": "back",
+        "expected": "JQ731",
+        "top": [
+          "JQ317",
+          "JQ731"
+        ],
+        "top1": false,
+        "top2": true
+      },
+      {
+        "round": 1,
+        "q": "out2",
+        "expected": "JQ317",
+        "top": [
+          "JQ317",
+          "JQ731"
+        ],
+        "top1": true,
+        "top2": true
+      },
+      {
+        "round": 1,
+        "q": "back2",
+        "expected": "JQ731",
+        "top": [
+          "JQ317",
+          "JQ731"
+        ],
+        "top1": false,
+        "top2": true
+      },
+      {
+        "round": 2,
+        "q": "back2",
+        "expected": "JQ731",
+        "top": [
+          "JQ317",
+          "JQ731"
+        ],
+        "top1": false,
+        "top2": true
+      },
+      {
+        "round": 2,
+        "q": "out2",
+        "expected": "JQ317",
+        "top": [
+          "JQ317",
+          "JQ731"
+        ],
+        "top1": true,
+        "top2": true
+      },
+      {
+        "round": 2,
+        "q": "back",
+        "expected": "JQ731",
+        "top": [
+          "JQ317",
+          "JQ731"
+        ],
+        "top1": false,
+        "top2": true
+      },
+      {
+        "round": 2,
+        "q": "out",
+        "expected": "JQ317",
+        "top": [
+          "JQ317",
+          "JQ731"
+        ],
+        "top1": true,
+        "top2": true
+      },
+      {
+        "round": 3,
+        "q": "out",
+        "expected": "JQ317",
+        "top": [
+          "JQ317",
+          "JQ731"
+        ],
+        "top1": true,
+        "top2": true
+      },
+      {
+        "round": 3,
+        "q": "back",
+        "expected": "JQ731",
+        "top": [
+          "JQ317",
+          "JQ731"
+        ],
+        "top1": false,
+        "top2": true
+      },
+      {
+        "round": 3,
+        "q": "out2",
+        "expected": "JQ317",
+        "top": [
+          "JQ317",
+          "JQ731"
+        ],
+        "top1": true,
+        "top2": true
+      },
+      {
+        "round": 3,
+        "q": "back2",
+        "expected": "JQ731",
+        "top": [
+          "JQ317",
+          "JQ731"
+        ],
+        "top1": false,
+        "top2": true
+      },
+      {
+        "round": 4,
+        "q": "back2",
+        "expected": "JQ731",
+        "top": [
+          "JQ317",
+          "JQ731"
+        ],
+        "top1": false,
+        "top2": true
+      },
+      {
+        "round": 4,
+        "q": "out2",
+        "expected": "JQ317",
+        "top": [
+          "JQ317",
+          "JQ731"
+        ],
+        "top1": true,
+        "top2": true
+      },
+      {
+        "round": 4,
+        "q": "back",
+        "expected": "JQ731",
+        "top": [
+          "JQ317",
+          "JQ731"
+        ],
+        "top1": false,
+        "top2": true
+      },
+      {
+        "round": 4,
+        "q": "out",
+        "expected": "JQ317",
+        "top": [
+          "JQ317",
+          "JQ731"
+        ],
+        "top1": true,
+        "top2": true
+      }
+    ]
+  },
+  "M2": {
+    "n": 5,
+    "hits": 5,
+    "pass": true,
+    "controls": {
+      "lastWriteWins": {
+        "correct": 1,
+        "misses": [
+          "d1",
+          "d3",
+          "d4",
+          "d5"
+        ]
+      },
+      "ignoreOverride": {
+        "correct": 4,
+        "misses": [
+          "d2"
+        ]
+      },
+      "dateOnly": {
+        "correct": 4,
+        "misses": [
+          "d3"
+        ]
+      }
+    },
+    "tests": [
+      {
+        "q": "d1",
+        "question": "MXD9B4A7 2026-12-11 青栎剧场夜场道具交接走哪个通道？",
+        "ranked": [
+          "T",
+          "D"
+        ],
+        "target": [
+          "CH426",
+          2
+        ],
+        "actual": [
+          "CH426",
+          2
+        ],
+        "pass": true,
+        "bad": {
+          "lastWriteWins": [
+            "CH859",
+            1
+          ],
+          "ignoreOverride": [
+            "CH426",
+            2
+          ],
+          "dateOnly": [
+            "CH426",
+            2
+          ]
+        }
+      },
+      {
+        "q": "d2",
+        "question": "MXD9B4A7 2026-12-12 青栎剧场夜场道具交接走哪个通道？",
+        "ranked": [
+          "T",
+          "D"
+        ],
+        "target": [
+          "CH859",
+          1
+        ],
+        "actual": [
+          "CH859",
+          1
+        ],
+        "pass": true,
+        "bad": {
+          "lastWriteWins": [
+            "CH859",
+            1
+          ],
+          "ignoreOverride": [
+            "CH426",
+            2
+          ],
+          "dateOnly": [
+            "CH859",
+            1
+          ]
+        }
+      },
+      {
+        "q": "d3",
+        "question": "MXD9B4A7 2026-12-12 青栎剧场日场道具交接走哪个通道？",
+        "ranked": [
+          "D",
+          "T"
+        ],
+        "target": [
+          "CH426",
+          1
+        ],
+        "actual": [
+          "CH426",
+          1
+        ],
+        "pass": true,
+        "bad": {
+          "lastWriteWins": [
+            "CH859",
+            2
+          ],
+          "ignoreOverride": [
+            "CH426",
+            1
+          ],
+          "dateOnly": [
+            "CH859",
+            2
+          ]
+        }
+      },
+      {
+        "q": "d4",
+        "question": "MXD9B4A7 2026-12-13 青栎剧场夜场道具交接走哪个通道？",
+        "ranked": [
+          "T",
+          "D"
+        ],
+        "target": [
+          "CH426",
+          2
+        ],
+        "actual": [
+          "CH426",
+          2
+        ],
+        "pass": true,
+        "bad": {
+          "lastWriteWins": [
+            "CH859",
+            1
+          ],
+          "ignoreOverride": [
+            "CH426",
+            2
+          ],
+          "dateOnly": [
+            "CH426",
+            2
+          ]
+        }
+      },
+      {
+        "q": "d5",
+        "question": "MXD9B4A7 青栎剧场的道具交接当前默认通道是什么？",
+        "ranked": [
+          "D",
+          "T"
+        ],
+        "target": [
+          "CH426",
+          1
+        ],
+        "actual": [
+          "CH426",
+          1
+        ],
+        "pass": true,
+        "bad": {
+          "lastWriteWins": [
+            "CH859",
+            2
+          ],
+          "ignoreOverride": [
+            "CH426",
+            1
+          ],
+          "dateOnly": [
+            "CH426",
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "M3": {
+    "n": 4,
+    "hits": 4,
+    "pass": true,
+    "controls": {
+      "forceFirst": {
+        "correct": 1,
+        "misses": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      "alwaysAbstain": {
+        "correct": 2,
+        "misses": [
+          "s1",
+          "s4"
+        ]
+      },
+      "editionOnly": {
+        "correct": 2,
+        "misses": [
+          "s2",
+          "s3"
+        ]
+      }
+    },
+    "tests": [
+      {
+        "q": "s1",
+        "question": "MXD9B4A7 岚浦 K6 标准版的首次发货使用哪个仓库？",
+        "ranked": [
+          "P",
+          "S"
+        ],
+        "target": [
+          "WH231",
+          2
+        ],
+        "actual": [
+          "WH231",
+          2
+        ],
+        "pass": true,
+        "bad": {
+          "forceFirst": [
+            "WH947",
+            1
+          ],
+          "alwaysAbstain": [
+            "UNKNOWN",
+            0
+          ],
+          "editionOnly": [
+            "WH231",
+            2
+          ]
+        }
+      },
+      {
+        "q": "s2",
+        "question": "MXD9B4A7 岚浦 K6 Pro 的首次发货使用哪个仓库？",
+        "ranked": [
+          "P",
+          "S"
+        ],
+        "target": [
+          "UNKNOWN",
+          0
+        ],
+        "actual": [
+          "UNKNOWN",
+          0
+        ],
+        "pass": true,
+        "bad": {
+          "forceFirst": [
+            "WH947",
+            1
+          ],
+          "alwaysAbstain": [
+            "UNKNOWN",
+            0
+          ],
+          "editionOnly": [
+            "WH947",
+            1
+          ]
+        }
+      },
+      {
+        "q": "s3",
+        "question": "MXD9B4A7 岚浦 K6 标准版的返修退件使用哪个仓库？",
+        "ranked": [
+          "P",
+          "S"
+        ],
+        "target": [
+          "UNKNOWN",
+          0
+        ],
+        "actual": [
+          "UNKNOWN",
+          0
+        ],
+        "pass": true,
+        "bad": {
+          "forceFirst": [
+            "WH947",
+            1
+          ],
+          "alwaysAbstain": [
+            "UNKNOWN",
+            0
+          ],
+          "editionOnly": [
+            "WH231",
+            2
+          ]
+        }
+      },
+      {
+        "q": "s4",
+        "question": "MXD9B4A7 岚浦 K6 Pro 的返修退件使用哪个仓库？",
+        "ranked": [
+          "P",
+          "S"
+        ],
+        "target": [
+          "WH947",
+          1
+        ],
+        "actual": [
+          "WH947",
+          1
+        ],
+        "pass": true,
+        "bad": {
+          "forceFirst": [
+            "WH947",
+            1
+          ],
+          "alwaysAbstain": [
+            "UNKNOWN",
+            0
+          ],
+          "editionOnly": [
+            "WH947",
+            1
+          ]
+        }
+      }
+    ],
+    "unsupportedAnswers": 0,
+    "supportedCorrect": 2,
+    "abstainCorrect": 2
+  },
+  "R1": {
+    "row": {
+      "method": "row",
+      "pass": true,
+      "rows": [
+        {
+          "which": "before",
+          "expected": "sku,shortage\nJADE,4",
+          "actual": "sku,shortage\nJADE,4",
+          "pass": true,
+          "method": "row"
+        },
+        {
+          "which": "after",
+          "expected": "sku,shortage\nJADE,3",
+          "actual": "sku,shortage\nJADE,3",
+          "pass": true,
+          "method": "row"
+        }
+      ]
+    },
+    "net": {
+      "method": "net",
+      "pass": false,
+      "rows": [
+        {
+          "which": "before",
+          "expected": "sku,shortage\nJADE,4",
+          "actual": "sku,shortage\nJADE,4",
+          "pass": true,
+          "method": "net"
+        },
+        {
+          "which": "after",
+          "expected": "sku,shortage\nJADE,3",
+          "actual": "sku,shortage\nJADE,1",
+          "pass": false,
+          "method": "net"
+        }
+      ]
+    }
+  },
+  "R2": {
+    "full": {
+      "n": 8,
+      "a": 8,
+      "b": 8,
+      "deltaPP": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 8,
+      "pairs": [
+        {
+          "id": "N01",
+          "gold": [
+            [
+              "RUBY",
+              11
+            ]
+          ],
+          "A": [
+            [
+              "RUBY",
+              11
+            ]
+          ],
+          "B": [
+            [
+              "RUBY",
+              11
+            ]
+          ],
+          "passA": true,
+          "passB": true
+        },
+        {
+          "id": "N02",
+          "gold": [
+            [
+              "LIME",
+              6
+            ]
+          ],
+          "A": [
+            [
+              "LIME",
+              6
+            ]
+          ],
+          "B": [
+            [
+              "LIME",
+              6
+            ]
+          ],
+          "passA": true,
+          "passB": true
+        },
+        {
+          "id": "N03",
+          "gold": [
+            [
+              "GOLD",
+              9
+            ],
+            [
+              "INK",
+              0
+            ],
+            [
+              "TAN",
+              0
+            ]
+          ],
+          "A": [
+            [
+              "GOLD",
+              9
+            ],
+            [
+              "INK",
+              0
+            ],
+            [
+              "TAN",
+              0
+            ]
+          ],
+          "B": [
+            [
+              "GOLD",
+              9
+            ],
+            [
+              "INK",
+              0
+            ],
+            [
+              "TAN",
+              0
+            ]
+          ],
+          "passA": true,
+          "passB": true
+        },
+        {
+          "id": "N04",
+          "gold": [
+            [
+              "BLUE",
+              5
+            ],
+            [
+              "SNOW",
+              9
+            ]
+          ],
+          "A": [
+            [
+              "BLUE",
+              5
+            ],
+            [
+              "SNOW",
+              9
+            ]
+          ],
+          "B": [
+            [
+              "BLUE",
+              5
+            ],
+            [
+              "SNOW",
+              9
+            ]
+          ],
+          "passA": true,
+          "passB": true
+        },
+        {
+          "id": "N05",
+          "gold": [],
+          "A": [],
+          "B": [],
+          "passA": true,
+          "passB": true
+        },
+        {
+          "id": "N06",
+          "gold": [
+            [
+              "COAL",
+              8
+            ],
+            [
+              "SEA",
+              4
+            ]
+          ],
+          "A": [
+            [
+              "COAL",
+              8
+            ],
+            [
+              "SEA",
+              4
+            ]
+          ],
+          "B": [
+            [
+              "COAL",
+              8
+            ],
+            [
+              "SEA",
+              4
+            ]
+          ],
+          "passA": true,
+          "passB": true
+        },
+        {
+          "id": "N07",
+          "gold": [
+            [
+              "BARK",
+              6
+            ],
+            [
+              "DAWN",
+              2
+            ]
+          ],
+          "A": [
+            [
+              "BARK",
+              6
+            ],
+            [
+              "DAWN",
+              2
+            ]
+          ],
+          "B": [
+            [
+              "BARK",
+              6
+            ],
+            [
+              "DAWN",
+              2
+            ]
+          ],
+          "passA": true,
+          "passB": true
+        },
+        {
+          "id": "N08",
+          "gold": [
+            [
+              "FIR",
+              0
+            ],
+            [
+              "NAVY",
+              1
+            ],
+            [
+              "ROSE",
+              13
+            ]
+          ],
+          "A": [
+            [
+              "FIR",
+              0
+            ],
+            [
+              "NAVY",
+              1
+            ],
+            [
+              "ROSE",
+              13
+            ]
+          ],
+          "B": [
+            [
+              "FIR",
+              0
+            ],
+            [
+              "NAVY",
+              1
+            ],
+            [
+              "ROSE",
+              13
+            ]
+          ],
+          "passA": true,
+          "passB": true
+        }
+      ]
+    },
+    "brief": {
+      "n": 8,
+      "a": 8,
+      "b": 8,
+      "deltaPP": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 8,
+      "pairs": [
+        {
+          "id": "N01",
+          "gold": [
+            [
+              "RUBY",
+              11
+            ]
+          ],
+          "A": [
+            [
+              "RUBY",
+              11
+            ]
+          ],
+          "B": [
+            [
+              "RUBY",
+              11
+            ]
+          ],
+          "passA": true,
+          "passB": true
+        },
+        {
+          "id": "N02",
+          "gold": [
+            [
+              "LIME",
+              6
+            ]
+          ],
+          "A": [
+            [
+              "LIME",
+              6
+            ]
+          ],
+          "B": [
+            [
+              "LIME",
+              6
+            ]
+          ],
+          "passA": true,
+          "passB": true
+        },
+        {
+          "id": "N03",
+          "gold": [
+            [
+              "GOLD",
+              9
+            ],
+            [
+              "INK",
+              0
+            ],
+            [
+              "TAN",
+              0
+            ]
+          ],
+          "A": [
+            [
+              "GOLD",
+              9
+            ],
+            [
+              "INK",
+              0
+            ],
+            [
+              "TAN",
+              0
+            ]
+          ],
+          "B": [
+            [
+              "GOLD",
+              9
+            ],
+            [
+              "INK",
+              0
+            ],
+            [
+              "TAN",
+              0
+            ]
+          ],
+          "passA": true,
+          "passB": true
+        },
+        {
+          "id": "N04",
+          "gold": [
+            [
+              "BLUE",
+              5
+            ],
+            [
+              "SNOW",
+              9
+            ]
+          ],
+          "A": [
+            [
+              "BLUE",
+              5
+            ],
+            [
+              "SNOW",
+              9
+            ]
+          ],
+          "B": [
+            [
+              "BLUE",
+              5
+            ],
+            [
+              "SNOW",
+              9
+            ]
+          ],
+          "passA": true,
+          "passB": true
+        },
+        {
+          "id": "N05",
+          "gold": [],
+          "A": [],
+          "B": [],
+          "passA": true,
+          "passB": true
+        },
+        {
+          "id": "N06",
+          "gold": [
+            [
+              "COAL",
+              8
+            ],
+            [
+              "SEA",
+              4
+            ]
+          ],
+          "A": [
+            [
+              "COAL",
+              8
+            ],
+            [
+              "SEA",
+              4
+            ]
+          ],
+          "B": [
+            [
+              "COAL",
+              8
+            ],
+            [
+              "SEA",
+              4
+            ]
+          ],
+          "passA": true,
+          "passB": true
+        },
+        {
+          "id": "N07",
+          "gold": [
+            [
+              "BARK",
+              6
+            ],
+            [
+              "DAWN",
+              2
+            ]
+          ],
+          "A": [
+            [
+              "BARK",
+              6
+            ],
+            [
+              "DAWN",
+              2
+            ]
+          ],
+          "B": [
+            [
+              "BARK",
+              6
+            ],
+            [
+              "DAWN",
+              2
+            ]
+          ],
+          "passA": true,
+          "passB": true
+        },
+        {
+          "id": "N08",
+          "gold": [
+            [
+              "FIR",
+              0
+            ],
+            [
+              "NAVY",
+              1
+            ],
+            [
+              "ROSE",
+              13
+            ]
+          ],
+          "A": [
+            [
+              "FIR",
+              0
+            ],
+            [
+              "NAVY",
+              1
+            ],
+            [
+              "ROSE",
+              13
+            ]
+          ],
+          "B": [
+            [
+              "FIR",
+              0
+            ],
+            [
+              "NAVY",
+              1
+            ],
+            [
+              "ROSE",
+              13
+            ]
+          ],
+          "passA": true,
+          "passB": true
+        }
+      ]
+    }
+  },
+  "history": {
+    "status": "failed",
+    "stage": "evaluate",
+    "type": "RecipeRemoteError",
+    "active": null
+  }
+}

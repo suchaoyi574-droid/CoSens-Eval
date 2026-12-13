@@ -1,0 +1,8 @@
+line_id,rev,sku,ordered,received,status
+q,1,BARK,7,13,OPEN
+q,11,BARK,17,11,OPEN
+t,3,DAWN,14,0,OPEN
+w,1,ASH,5,8,OPEN
+t,12,DAWN,14,12,OPEN
+w,2,ASH,5,2,CANCELLED
+j,6,BARK,9,9,OPEN

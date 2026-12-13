@@ -1,0 +1,566 @@
+{
+  "v1": "2a811ec02d64d845d57d3a9ae9e7afe7370716ed",
+  "batch": "EV237215",
+  "receipt": {
+    "B1": {
+      "source": "local-B1",
+      "state": "committed",
+      "revision": 1,
+      "accepted": "2026-12-12T04:48:05.442Z",
+      "committed": "2026-12-12T04:48:34.926Z"
+    },
+    "B2": {
+      "source": "local-B2",
+      "state": "committed",
+      "revision": 1,
+      "accepted": "2026-12-12T04:48:35.938Z",
+      "committed": "2026-12-12T04:48:49.962Z"
+    }
+  },
+  "observations": [
+    {
+      "round": 1,
+      "time": "2026-12-12T04:49:37.826Z",
+      "q": "out",
+      "question": "EV237215 苍鹭向白帆移交展品，交接单号是多少？",
+      "expected": "B1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "time": "2026-12-12T04:49:39.691Z",
+      "q": "back",
+      "question": "EV237215 白帆向苍鹭移交展品，交接单号是多少？",
+      "expected": "B2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "time": "2026-12-12T04:49:41.902Z",
+      "q": "out2",
+      "question": "EV237215 白帆从苍鹭收到展品，用的是哪张交接单？",
+      "expected": "B1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "time": "2026-12-12T04:49:44.515Z",
+      "q": "back2",
+      "question": "EV237215 苍鹭从白帆收到展品，用的是哪张交接单？",
+      "expected": "B2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "time": "2026-12-12T04:50:29.723Z",
+      "q": "back2",
+      "question": "EV237215 苍鹭从白帆收到展品，用的是哪张交接单？",
+      "expected": "B2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "time": "2026-12-12T04:50:31.573Z",
+      "q": "out2",
+      "question": "EV237215 白帆从苍鹭收到展品，用的是哪张交接单？",
+      "expected": "B1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "time": "2026-12-12T04:50:33.312Z",
+      "q": "back",
+      "question": "EV237215 白帆向苍鹭移交展品，交接单号是多少？",
+      "expected": "B2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "time": "2026-12-12T04:50:35.173Z",
+      "q": "out",
+      "question": "EV237215 苍鹭向白帆移交展品，交接单号是多少？",
+      "expected": "B1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "time": "2026-12-12T04:51:11.019Z",
+      "q": "out",
+      "question": "苍鹭向白帆移交展品，交接单号是多少？",
+      "expected": "B1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 1.130042
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.901857
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "time": "2026-12-12T04:51:12.956Z",
+      "q": "back",
+      "question": "白帆向苍鹭移交展品，交接单号是多少？",
+      "expected": "B2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 1.126145
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.905573
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "time": "2026-12-12T04:51:14.826Z",
+      "q": "out2",
+      "question": "白帆从苍鹭收到展品，用的是哪张交接单？",
+      "expected": "B1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 1.099571
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.885832
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "time": "2026-12-12T04:51:17.330Z",
+      "q": "back2",
+      "question": "苍鹭从白帆收到展品，用的是哪张交接单？",
+      "expected": "B2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 1.088487
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.873229
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "time": "2026-12-12T04:52:07.538Z",
+      "q": "back2",
+      "question": "EV237215 苍鹭从白帆收到展品，用的是哪张交接单？",
+      "expected": "B2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 1.061388
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.899701
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "time": "2026-12-12T04:52:09.856Z",
+      "q": "out2",
+      "question": "EV237215 白帆从苍鹭收到展品，用的是哪张交接单？",
+      "expected": "B1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 1.080558
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.907147
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "time": "2026-12-12T04:52:12.149Z",
+      "q": "back",
+      "question": "EV237215 白帆向苍鹭移交展品，交接单号是多少？",
+      "expected": "B2",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 1.10759
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.91702
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "time": "2026-12-12T04:52:14.025Z",
+      "q": "out",
+      "question": "EV237215 苍鹭向白帆移交展品，交接单号是多少？",
+      "expected": "B1",
+      "total": 8,
+      "hits": [
+        {
+          "rank": 1,
+          "ids": [
+            "B1"
+          ],
+          "verbatim": [
+            "B1"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "苍鹭向白帆移交展品，交接单号为 JQ317",
+            "score": 1.1089
+          }
+        },
+        {
+          "rank": 2,
+          "ids": [
+            "B2"
+          ],
+          "verbatim": [
+            "B2"
+          ],
+          "scoped": true,
+          "proof": {
+            "text": "白帆向苍鹭移交展品，交接单号为 JQ731",
+            "score": 0.914695
+          }
+        }
+      ]
+    }
+  ]
+}

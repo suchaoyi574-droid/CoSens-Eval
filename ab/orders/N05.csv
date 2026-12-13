@@ -1,0 +1,4 @@
+line_id,rev,sku,ordered,received,status
+a,7,PEAR,8,0,CANCELLED
+b,12,RAIN,8,3,CANCELLED
+b,9,RAIN,8,3,OPEN

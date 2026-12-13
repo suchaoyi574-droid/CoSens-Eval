@@ -1,0 +1,6 @@
+line_id,rev,sku,ordered,received,status
+a,12,SNOW,15,6,OPEN
+a,8,SNOW,15,5,CANCELLED
+b,1,SNOW,3,8,OPEN
+c,1,BLUE,9,4,OPEN
+a,2,SNOW,15,0,OPEN

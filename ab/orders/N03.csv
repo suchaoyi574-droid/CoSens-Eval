@@ -1,0 +1,5 @@
+line_id,rev,sku,ordered,received,status
+c,1,INK,7,7,OPEN
+b,1,TAN,12,15,OPEN
+a,3,AZUR,19,11,CANCELLED
+d,1,GOLD,18,9,OPEN

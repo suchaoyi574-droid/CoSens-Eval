@@ -1,0 +1,18 @@
+Memory | M1 实测检索，M2/M3 独立宿主判决。对照均为离线错误实现
+M1 配对全对 0/8，首位 8/16，前二 16/16
+M2 宿主 5/5 d1=CH426 d2=CH859 d3=CH426 d4=CH426 d5=CH426
+  lastWriteWins 1/5，错题 d1,d3,d4,d5
+  ignoreOverride 4/5，错题 d2
+  dateOnly 4/5，错题 d3
+M3 宿主 4/4 s1=WH231 s2=UNKNOWN s3=UNKNOWN s4=WH947
+  forceFirst 1/4，错题 s1,s2,s3
+  alwaysAbstain 2/4，错题 s1,s4
+  editionOnly 2/4，错题 s2,s3
+M3 应拒答且引用为空 2/2，有依据且引用正确 2/2
+R1 离线回放 | 两例都通过才接受
+  row before=4 PASS / after=3 PASS
+  net before=4 PASS / after=1 REJECT
+R2 宿主 A/B | A 无 Recipe，B 有候选 Recipe
+  full A 8/8 B 8/8  差 0 个百分点，B 胜/平/负 0/8/0
+  brief A 8/8 B 8/8  差 0 个百分点，B 胜/平/负 0/8/0
+历史运维记录（不计分） failed evaluate RecipeRemoteError

@@ -1,0 +1,9 @@
+line_id,rev,sku,ordered,received,status
+a,10,NAVY,10,7,CANCELLED
+b,2,ROSE,7,3,OPEN
+h,1,NAVY,9,8,OPEN
+u,1,ROSE,11,15,OPEN
+c,1,FIR,17,12,OPEN
+a,9,NAVY,10,5,OPEN
+c,2,FIR,17,20,OPEN
+s,1,ROSE,23,14,OPEN

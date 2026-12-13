@@ -1,0 +1,320 @@
+{
+  "meta": {
+    "date": "2026-12-13",
+    "host": "Codex",
+    "config": "same inherited parent model, no model override",
+    "model_snapshot": null,
+    "temperature": null,
+    "seed": null,
+    "contexts": 4,
+    "orders_per_context": 8,
+    "trial": "one fresh context per arm, no shared history, only prompt file read; full first, brief exploratory second",
+    "capture": "JSON responses transcribed from separate sessions; sha256 covers the UTF-8 task text only"
+  },
+  "arms": {
+    "fullA": {
+      "sha256": "02b44b7bf4ea55e4dc4ba83b9166a3cd3a6663a97ca389d842b84fdb418e4614",
+      "answers": {
+        "N01": [
+          [
+            "RUBY",
+            11
+          ]
+        ],
+        "N02": [
+          [
+            "LIME",
+            6
+          ]
+        ],
+        "N03": [
+          [
+            "GOLD",
+            9
+          ],
+          [
+            "INK",
+            0
+          ],
+          [
+            "TAN",
+            0
+          ]
+        ],
+        "N04": [
+          [
+            "BLUE",
+            5
+          ],
+          [
+            "SNOW",
+            9
+          ]
+        ],
+        "N05": [],
+        "N06": [
+          [
+            "COAL",
+            8
+          ],
+          [
+            "SEA",
+            4
+          ]
+        ],
+        "N07": [
+          [
+            "BARK",
+            6
+          ],
+          [
+            "DAWN",
+            2
+          ]
+        ],
+        "N08": [
+          [
+            "FIR",
+            0
+          ],
+          [
+            "NAVY",
+            1
+          ],
+          [
+            "ROSE",
+            13
+          ]
+        ]
+      }
+    },
+    "fullB": {
+      "sha256": "5de4cb9091fc474c986c265613bcdbf42031171549347b2c4e4b46df850cf411",
+      "answers": {
+        "N01": [
+          [
+            "RUBY",
+            11
+          ]
+        ],
+        "N02": [
+          [
+            "LIME",
+            6
+          ]
+        ],
+        "N03": [
+          [
+            "GOLD",
+            9
+          ],
+          [
+            "INK",
+            0
+          ],
+          [
+            "TAN",
+            0
+          ]
+        ],
+        "N04": [
+          [
+            "BLUE",
+            5
+          ],
+          [
+            "SNOW",
+            9
+          ]
+        ],
+        "N05": [],
+        "N06": [
+          [
+            "COAL",
+            8
+          ],
+          [
+            "SEA",
+            4
+          ]
+        ],
+        "N07": [
+          [
+            "BARK",
+            6
+          ],
+          [
+            "DAWN",
+            2
+          ]
+        ],
+        "N08": [
+          [
+            "FIR",
+            0
+          ],
+          [
+            "NAVY",
+            1
+          ],
+          [
+            "ROSE",
+            13
+          ]
+        ]
+      }
+    },
+    "briefA": {
+      "sha256": "7f66d8be8bfd35b7e295310649ac450eea0cc7ae6fef477b4c94662e8ff057d3",
+      "answers": {
+        "N01": [
+          [
+            "RUBY",
+            11
+          ]
+        ],
+        "N02": [
+          [
+            "LIME",
+            6
+          ]
+        ],
+        "N03": [
+          [
+            "GOLD",
+            9
+          ],
+          [
+            "INK",
+            0
+          ],
+          [
+            "TAN",
+            0
+          ]
+        ],
+        "N04": [
+          [
+            "BLUE",
+            5
+          ],
+          [
+            "SNOW",
+            9
+          ]
+        ],
+        "N05": [],
+        "N06": [
+          [
+            "COAL",
+            8
+          ],
+          [
+            "SEA",
+            4
+          ]
+        ],
+        "N07": [
+          [
+            "BARK",
+            6
+          ],
+          [
+            "DAWN",
+            2
+          ]
+        ],
+        "N08": [
+          [
+            "FIR",
+            0
+          ],
+          [
+            "NAVY",
+            1
+          ],
+          [
+            "ROSE",
+            13
+          ]
+        ]
+      }
+    },
+    "briefB": {
+      "sha256": "1b0d1a8767f5127a6a05701e62bd8a2402e1097e0a9bdd93239cd6cf1b3cac92",
+      "answers": {
+        "N01": [
+          [
+            "RUBY",
+            11
+          ]
+        ],
+        "N02": [
+          [
+            "LIME",
+            6
+          ]
+        ],
+        "N03": [
+          [
+            "GOLD",
+            9
+          ],
+          [
+            "INK",
+            0
+          ],
+          [
+            "TAN",
+            0
+          ]
+        ],
+        "N04": [
+          [
+            "BLUE",
+            5
+          ],
+          [
+            "SNOW",
+            9
+          ]
+        ],
+        "N05": [],
+        "N06": [
+          [
+            "COAL",
+            8
+          ],
+          [
+            "SEA",
+            4
+          ]
+        ],
+        "N07": [
+          [
+            "BARK",
+            6
+          ],
+          [
+            "DAWN",
+            2
+          ]
+        ],
+        "N08": [
+          [
+            "FIR",
+            0
+          ],
+          [
+            "NAVY",
+            1
+          ],
+          [
+            "ROSE",
+            13
+          ]
+        ]
+      }
+    }
+  }
+}
