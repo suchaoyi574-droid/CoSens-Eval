@@ -67,7 +67,7 @@ else {
  console.log('  R1a 必选规则覆盖门禁（对历史云端 6 项评分重算）：旧口径 score='+coverage.legacyScore+' '+coverage.legacyStatus+' -> 新门禁 '+coverage.verifiedCount+'/'+coverage.total+' verified '+coverage.verdict+'（未触发：'+coverage.unverified.join(',')+'）');
  console.log('  R1b 单行超收反例回放（原例 + 反例全过才接受）：');
  for(const r of [row,net])console.log('     '+r.method+' '+r.rows.map(x=>x.which+'='+x.actual.split(',').at(-1)+' '+(x.pass?'PASS':'REJECT')).join(' / ')+' => '+(r.pass?'ACCEPT':'REJECT'));
- console.log('[待验证项] 固定模型快照多轮 A/B（ab/run.mjs）| 更高难度/非常识口径新订单 | M2/M3 逐题独立会话（lib/decision.mjs --single）| 云端评分器接入与线上自动选用 Recipe');
+ console.log('[待验证项] 云端评分接入与线上自动选用 Recipe | 更高难度订单的固定模型多轮 A/B（ab/run.mjs）| M2/M3 逐题独立复测（lib/decision.mjs --single）');
  console.log('[单列历史运维记录（不计分）] '+report.history.status+' '+report.history.stage+' '+report.history.type+'（active='+report.history.active+'）');
 }
 if((args.includes('--direction')&&m1.pass===false)||((args.includes('--scope')||args.includes('--answers'))&&(m2.pass===false||m3.pass===false)))process.exitCode=2;

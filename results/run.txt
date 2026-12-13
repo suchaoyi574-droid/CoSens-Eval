@@ -21,5 +21,5 @@
   R1b 单行超收反例回放（原例 + 反例全过才接受）：
      row before=4 PASS / after=3 PASS => ACCEPT
      net before=4 PASS / after=1 REJECT => REJECT
-[待验证项] 固定模型快照多轮 A/B（ab/run.mjs）| 更高难度/非常识口径新订单 | M2/M3 逐题独立会话（lib/decision.mjs --single）| 云端评分器接入与线上自动选用 Recipe
+[待验证项] 云端评分接入与线上自动选用 Recipe | 更高难度订单的固定模型多轮 A/B（ab/run.mjs）| M2/M3 逐题独立复测（lib/decision.mjs --single）
 [单列历史运维记录（不计分）] failed evaluate RecipeRemoteError（active=null）
