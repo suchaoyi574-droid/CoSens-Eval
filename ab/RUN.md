@@ -29,6 +29,6 @@ node verify.mjs --ab .local/ab-02.json
 
 ## 结果口径
 
-`full` 明示全部计算规则，`brief` 只简述任务。各自比较 A（无 Recipe）与 B（有 Recipe）。奇数轮依次请求 `fullA → fullB → briefA → briefB`，偶数轮完全倒序。
+`full` 明示全部计算规则，`brief` 只简述任务。各自比较 A（无 Recipe）与 B（有 Recipe），构成 2×2 归因：`briefB − briefA` 衡量省略规则时 Recipe 携带业务口径的端到端增益，`briefB − fullA` 对比学到的方法与人工完整规范，`fullB − fullA` 衡量规则已给全时方法步骤的附加增益。奇数轮依次请求 `fullA → fullB → briefA → briefB`，偶数轮完全倒序。
 
 每组把 N01 至 N08 八个独立订单批次放在同一个上下文中，一次返回八个批次的答案。每轮四次模型调用，两个条件各有一对 A/B。批次得分反映同一次回答中的不同输入，不能当作八次独立模型试验。重复轮使用相同输入，报告时应区分轮数、调用数和批次数。

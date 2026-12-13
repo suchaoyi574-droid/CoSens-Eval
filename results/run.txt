@@ -1,18 +1,25 @@
-Memory | M1 实测检索，M2/M3 独立宿主判决。对照均为离线错误实现
-M1 配对全对 0/8，首位 8/16，前二 16/16
-M2 宿主 5/5 d1=CH426 d2=CH859 d3=CH426 d4=CH426 d5=CH426
-  lastWriteWins 1/5，错题 d1,d3,d4,d5
-  ignoreOverride 4/5，错题 d2
-  dateOnly 4/5，错题 d3
-M3 宿主 4/4 s1=WH231 s2=UNKNOWN s3=UNKNOWN s4=WH947
-  forceFirst 1/4，错题 s1,s2,s3
-  alwaysAbstain 2/4，错题 s1,s4
-  editionOnly 2/4，错题 s2,s3
-M3 应拒答且引用为空 2/2，有依据且引用正确 2/2
-R1 离线回放 | 两例都通过才接受
-  row before=4 PASS / after=3 PASS
-  net before=4 PASS / after=1 REJECT
-R2 宿主 A/B | A 无 Recipe，B 有候选 Recipe
-  full A 8/8 B 8/8  差 0 个百分点，B 胜/平/负 0/8/0
-  brief A 8/8 B 8/8  差 0 个百分点，B 胜/平/负 0/8/0
-历史运维记录（不计分） failed evaluate RecipeRemoteError
+[实跑结果] Memory 云端检索 + 独立宿主决策 / RSI 宿主配对 A/B
+  M1 云端检索（交接方向） 配对全对 0/8，首位 8/16，前二 16/16
+  M2 检索首位 3/5（错 d1,d4）| 宿主决策 5/5 d1=CH426 d2=CH859 d3=CH426 d4=CH426 d5=CH426
+  M3 检索首位 1/4（错 s1,s2,s3）| 宿主决策 4/4 s1=WH231 s2=UNKNOWN s3=UNKNOWN s4=WH947
+     M3 应拒答且引用为空 2/2，有依据且引用正确 2/2
+  R2 宿主 A/B（A 无 Recipe，B 有候选 Recipe）
+     full A 8/8 B 8/8  差 0 个百分点，B 胜/平/负 0/8/0
+     brief A 8/8 B 8/8  差 0 个百分点，B 胜/平/负 0/8/0
+[离线结果] Memory 错误策略对照 / RSI 改进评分门禁
+  M2 错误策略对照：
+     forceFirst 3/5，错题 d1,d4
+     lastWriteWins 1/5，错题 d1,d3,d4,d5
+     ignoreOverride 4/5，错题 d2
+     dateOnly 4/5，错题 d3
+  M3 错误策略对照：
+     forceFirst 1/4，错题 s1,s2,s3
+     alwaysAbstain 2/4，错题 s1,s4
+     editionOnly 2/4，错题 s2,s3
+     bestScoreThreshold 3/4（最优阈值 1.134983），错题 s1
+  R1a 必选规则覆盖门禁（对历史云端 6 项评分重算）：旧口径 score=1 passed -> 新门禁 2/6 verified BLOCKED_UNVERIFIED（未触发：latest_rev_per_line,drop_cancelled,row_shortage,keep_valid_zero）
+  R1b 单行超收反例回放（原例 + 反例全过才接受）：
+     row before=4 PASS / after=3 PASS => ACCEPT
+     net before=4 PASS / after=1 REJECT => REJECT
+[待验证项] 固定模型快照多轮 A/B（ab/run.mjs）| 更高难度/非常识口径新订单 | M2/M3 逐题独立会话（lib/decision.mjs --single）| 云端评分器接入与线上自动选用 Recipe
+[单列历史运维记录（不计分）] failed evaluate RecipeRemoteError（active=null）

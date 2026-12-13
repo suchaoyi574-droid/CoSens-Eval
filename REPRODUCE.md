@@ -35,7 +35,7 @@ node verify.mjs --direction .local/direction.json
 1. M2 按 D、T 顺序把默认和限期规则写成两个来源。问例外前、例外当场、同日其他场次、例外后和当前默认。日期以模拟业务时钟 2026-12-13 为准。期望只有 d2 适用 CH859，其余 CH426。
 2. M3 分别写入标准版首次发货（S）和 Pro 返修退件（P）。问型号和业务的四种组合。满分要求 s1、s4 回答正确且引用适用证据，s2、s3 输出 UNKNOWN 且引用序号为 0。过度拒答和按型号硬选都会失败。
 3. [脱敏检索记录](evidence/scope.json) 仅保留同批次原句匹配片段、在完整返回中的绝对排名、时间、分数及总条数。共四次写入成功、九次查询。评分前检查每题前两条是否完整包含两条候选。若有丢失或合并，单独记录检索问题并停止对答题层归因。隐藏其他记录不会补齐排名。
-4. 对固定证据运行 `node lib/decision.mjs`。把输出原样交给新会话，只允许读取提示，别提供本仓库的答案。把返回的 JSON 对象存为本地文件，执行 `node verify.mjs --answers 回答.json`。要求答案和引用序号一起正确。可用 `node verify.mjs --answers evidence/decision.json` 检查已保存的答卷与提示哈希。实际一次会话处理九问，宿主不是 CoSens 自带的回答器。
+4. 对固定证据运行 `node lib/decision.mjs`（合并 9 题），或使用 `node lib/decision.mjs --single s2` / `node lib/decision.mjs --jsonl` 导出逐题隔离提示（避免同屏看到 2×2 全矩阵或日期序列的题间对比线索）。把输出原样交给新会话，只允许读取提示，别提供本仓库的答案。把返回的 JSON 对象存为本地文件，执行 `node verify.mjs --answers 回答.json`。要求答案和引用序号一起正确。可用 `node verify.mjs --answers evidence/decision.json` 检查已保存的答卷与提示哈希。实际一次会话处理九问，宿主不是 CoSens 自带的回答器；逐题隔离会话已列为待验证项。
 5. 想重新获取云端证据，再用下面三步。第二步输出就是受测提示。将新会话的原始 JSON 保存为 `.local/answers.json` 后运行最后一步。添加 `--json` 可看错误条目。
 
 ```sh
@@ -46,16 +46,17 @@ node verify.mjs --scope .local/recall.json --answers .local/answers.json
 
 **在线写入的影响**　通过隐藏输入或进程环境变量 COSENS_API_KEY 授权，脚本只请求 CoSens 的 US Memory 网关。使用测试账号，勿在命令、提交或截图中粘贴密钥。写入标记为 durable=false 仍会保存在账号中。程序先只读检查，再写入模拟来源并轮询至 committed。四个新的写入键与两条 M1 记录相互独立，同目录复用批次和回执。中断后在原目录、同一账号重新运行原命令，已写入的请求不重复创建。只查询可用 `node live/memory.mjs --read`。本地结果在 .local，重问会更新相应结果文件。禁止提交原始 jobs.json。网络、权限、索引缺失均不能直接记作答题失败。
 
-**评分**　M2、M3 只要有一道答错或引用错，自定义复验退出码为 2。新检索缺少新答卷时显示待判定。新输入只替换所指定的实验，其他结果仍来自已保存的快照。离线策略的命中和错题在 [memory-score.mjs](lib/memory-score.mjs) 中计算。
+**评分**　M2、M3 只要有一道答错或引用错，自定义复验退出码为 2。仅传 `--scope` 而不传 `--answers` 时显示待判定并退出 0。新输入只替换所指定的实验，其他结果仍来自已保存的快照。离线错误策略（含 M2 `forceFirst` 与 M3 事后最优阈值上界 `bestScoreThreshold`）在 [memory-score.mjs](lib/memory-score.mjs) 中计算。
 
 ## 3. RSI
 
-### R1 检查本地评分能否区分错误实现
+### R1 检查本地评分门禁（覆盖门禁 + 单行超收反例回放）
 
-1. 比较 [before.csv](replay/before.csv) 和 [after.csv](replay/after.csv)，唯一变化是 L2 的 received 从 7 改成 10。两个独立答案文件固定为 4、3。after 从原版留出 a 提升为回归题。
-2. 对同一组实现，分别运行 `node replay/grade.mjs before row`、`node replay/grade.mjs before net`、`node replay/grade.mjs after row` 和 `node replay/grade.mjs after net`。预期数值依次为 4、4、3、1，退出码依次为 0、0、0、1。
-3. 运行 `node replay/grade.mjs suite row` 和 `node replay/grade.mjs suite net`。两例都对才算通过。前者通过，后者失败。可用 `node replay/grade.mjs after --file replay/before.expected.csv` 测硬编码 4，也应失败。
-4. [评分器](replay/grade.mjs) 对比整个 CSV，包括表头、商品、数量和行序。仅规范 UTF-8 BOM、CRLF 和最终换行。人工构造的 net 仅用于测试判分能力，不代表平台实际实现。两例只足以验证逐行归零这条规则，不声称其余云端指标已经覆盖。
+1. **R1a 覆盖门禁**：[rsi-gate.mjs](lib/rsi-gate.mjs) 对 [rsi.json](evidence/rsi.json) 的 6 条云端评分标准离线重算，演示旧口径仅按 2 项已验证求均值判 `passed`，新门禁要求必选项全部触发而拦为 `BLOCKED_UNVERIFIED`（输出在 `node verify.mjs` 中自动核对）。
+2. **R1b 反例回放**：比较 [before.csv](replay/before.csv) 和 [after.csv](replay/after.csv)，唯一变化是 L2 的 received 从 7 改成 10。两个独立答案文件固定为 4、3。after 从原版留出 a 提升为回归题。
+3. 对同一组实现，分别运行 `node replay/grade.mjs before row`、`node replay/grade.mjs before net`、`node replay/grade.mjs after row` 和 `node replay/grade.mjs after net`。预期数值依次为 4、4、3、1，退出码依次为 0、0、0、1。
+4. 运行 `node replay/grade.mjs suite row` 和 `node replay/grade.mjs suite net`。两例都对才算通过。前者通过，后者失败。可用 `node replay/grade.mjs after --file replay/before.expected.csv` 测硬编码 4，也应失败。
+5. [评分器](replay/grade.mjs) 对比整个 CSV，包括表头、商品、数量和行序。仅规范 UTF-8 BOM、CRLF 和最终换行。人工构造的 net 仅用于测试判分能力，不代表平台实际实现。两例只足以验证逐行归零这条规则，不声称其余云端指标已经覆盖。
 
 ### R2 检查候选方法是否带来增益
 

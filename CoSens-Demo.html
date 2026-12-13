@@ -390,40 +390,40 @@ const views=[
   {
     id:'M2',source:'MEMORY',kind:'API 检索与宿主实测 · 2026.12.13',
     headline:'只改一晚的通道，次日恢复默认',
-    lead:'只信最新通知会答错 4 题。宿主 AI 按日期和场次选通道，5 题都引用了适用的记录。',
+    lead:'云端检索首位仅 3/5（例外前与次日仍把 CH859 排第一），只信最新仅 1/5。宿主 AI 按日期和场次选通道，5/5 答对且引用正确。',
     metric:ratio(5,5),label:'宿主回答和引用均正确',
-    limit:'只信最新记录是离线对照。宿主 AI 只看每题实际检索的前两条。',
+    limit:'只信最新与盲信首条是离线对照。宿主 AI 只看每题实际检索的前两条。',
     key:'切换问题', count:5, start:3, render:showQueries,
     notes:[
       ['临时安排的范围','青栎剧场的道具交接默认走 CH426。只有 2026 年 12 月 12 日夜场改走 CH859。检查前一天、当晚、同日日场、次日及当前默认通道。'],
-      ['三个错误对照','始终采用最后写入的通道只对 1/5。始终忽略临时通知会错过当晚，得 4/5。只看日期会误改同日日场，也得 4/5。'],
+      ['四个错误对照','盲信 API 检索首条只对 3/5（错 d1 例外前、d4 到期恢复）。始终采用最后写入只对 1/5。始终忽略例外错 d2（4/5）。只看日期错同日日场 d3（4/5）。'],
       ...answerInfo
     ]
   },
   {
     id:'M3',source:'MEMORY',kind:'API 检索与宿主实测 · 2026.12.13',
     headline:'型号和业务都对得上，才能报仓库',
-    lead:'强选首条只对 1/4，全部拒答只对 2/4。宿主 AI 答对两道有依据的问题，对另外两道正确拒答。',
+    lead:'强选首条只对 1/4，即使事后取最优分值阈值也至多 3/4。宿主 AI 答对两道有依据问题，对两道无依据问题正确拒答。',
     metric:ratio(4,4),label:'宿主回答和引用均正确',
-    limit:'拒答只表示这两条记录不足以确定仓库。强选和全拒均为离线对照。',
+    limit:'拒答只表示这两条记录不足以确定仓库。强选、全拒与分数阈值均为离线对照。',
     key:'切换问题', count:4, start:1, render:showQueries,
     notes:[
       ['两个有答案，两个缺依据','标准版首次发货用 WH231，Pro 版返修退件用 WH947。两份记录均未说明 Pro 版首次发货或标准版返修退件应使用哪个仓库。'],
-      ['三个错误对照','强选首条会把所有问题都答成 WH947，只对 1/4。全部拒答或只按型号选仓库各对 2/4。必须同时通过有依据和缺依据的两类问题。'],
+      ['四个错误对照','强选首条全答 WH947，只对 1/4。无依据题 s2(1.056) 和 s3(1.110) 的首条召回分高于有依据题 s1(0.997)，因此任何分数阈值至多 3/4。全拒或只按型号选各对 2/4。'],
       ...answerInfo
     ]
   },
   {
-    id:'R1',source:'RSI',kind:'本地评分 · 两份固定样本',
+    id:'R1',source:'RSI',kind:'本地双门禁 · 覆盖检查 + 反例回放',
     headline:'多收的 2 件，不能抵扣另一行的欠交',
-    lead:'L2 的实收从 7 件改到 10 件。逐行归零得到 4 → 3 件，先汇总再归零得到 4 → 1 件。',
+    lead:'覆盖门禁拦下 2/6 未触发的旧放行；反例只改 L2 实收 7→10，逐行归零得 3 通过，先汇总再归零得 1 被拦。',
     metric:'3<em>件</em>',label:'改后应欠交',
-    limit:'两份样本都答对才通过。这里只验证本地评分能否拦住错误算法。',
+    limit:'原例与反例全过才接受；覆盖门禁同步检查必选项是否已触发。仅本地离线验证。',
     key:'切换改前和改后', v:'切换样本', count:2, start:1, render:showOrders,
     notes:[
-      ['只改一个数','两条有效订单行都属于商品 JADE。L1 始终订 10 件、收 7 件。L2 订 8 件，实收由 7 件改为 10 件，其他字段全部保持不变。'],
-      ['为什么原样本不够','改前两行都有欠交，先汇总和逐行计算都会得到 4。改后 L2 多收 2 件，不能抵掉 L1 的欠交。正确答案是 3，错误算法会算出 1。'],
-      ['本地评分的边界','对照两份预先固定的目标 CSV，任一结果不符即拦截。这里演示两种事先写好的算法，不能据此判断云端服务是否发现这一错误，也不能推断模型学会了新规则。']
+      ['必选覆盖门禁（R1a）','历史云端回放 6 项必选标准仅 2 项已验证、4 项未触发，旧口径仍给 1 分 passed。新覆盖门禁判 BLOCKED_UNVERIFIED，阻止未触发规则直接放行。'],
+      ['单行超收反例（R1b）','两条订单行均属 JADE。L1 始终订 10 收 7；L2 订 8，实收从 7 改为 10。改前两种算法都得 4；改后逐行归零得 3 通过，先汇总再归零得 1 被拦。'],
+      ['本地评分的边界','对照两份预先固定的目标 CSV，任一结果不符即拦截。这里演示本地双门禁，未改变 CoSens 云端评分器，也不能据此推断模型学会了新规则。']
     ]
   },
   {
@@ -491,7 +491,7 @@ function showQueries(){
   const proof=keys.map((k,i)=>'<div class="evidence '+(cite===i+1?'chosen':'')+'"><b class="index">'+(i+1)+'</b><p>'+
     evidence[k].replace(code(k),fmt(code(k)))+'。</p></div>').join('')
   const total=(fn,accent)=>'<code class="'+accent+'">'+tests.filter(fn).length+'/'+tests.length+'</code>'
-  const totals=fields(['答对题数',date?'':total(t=>t.target==='UNKNOWN','fail'),total(t=>t.control===t.target,'fail'),'',total(t=>t.correct,'ok')])
+  const totals=fields(['答对题数',date?total(t=>t.top===t.target,'fail'):total(t=>t.target==='UNKNOWN','fail'),total(t=>t.control===t.target,'fail'),'',total(t=>t.correct,'ok')])
   const outcome=cite?'<span>引用第 '+cite+' 条</span>'+fmt(actual):'<span>无适用记录，拒答</span><code>UNKNOWN</code>'
   byId('stage').innerHTML='<section class="split"><div class="panel"><div class="head"><h2>'+title+'</h2><small>点选一行查看依据</small></div>'+
     '<div class="grid labels">'+fields(cols)+'</div>'+rows+'<div class="grid total">'+totals+'</div></div>'+

@@ -240,6 +240,13 @@
     "hits": 5,
     "pass": true,
     "controls": {
+      "forceFirst": {
+        "correct": 3,
+        "misses": [
+          "d1",
+          "d4"
+        ]
+      },
       "lastWriteWins": {
         "correct": 1,
         "misses": [
@@ -270,6 +277,10 @@
           "T",
           "D"
         ],
+        "scores": [
+          1.108567,
+          1.107346
+        ],
         "target": [
           "CH426",
           2
@@ -280,6 +291,10 @@
         ],
         "pass": true,
         "bad": {
+          "forceFirst": [
+            "CH859",
+            1
+          ],
           "lastWriteWins": [
             "CH859",
             1
@@ -301,6 +316,10 @@
           "T",
           "D"
         ],
+        "scores": [
+          1.11357,
+          1.10397
+        ],
         "target": [
           "CH859",
           1
@@ -311,6 +330,10 @@
         ],
         "pass": true,
         "bad": {
+          "forceFirst": [
+            "CH859",
+            1
+          ],
           "lastWriteWins": [
             "CH859",
             1
@@ -332,6 +355,10 @@
           "D",
           "T"
         ],
+        "scores": [
+          1.104586,
+          1.101644
+        ],
         "target": [
           "CH426",
           1
@@ -342,6 +369,10 @@
         ],
         "pass": true,
         "bad": {
+          "forceFirst": [
+            "CH426",
+            1
+          ],
           "lastWriteWins": [
             "CH859",
             2
@@ -363,6 +394,10 @@
           "T",
           "D"
         ],
+        "scores": [
+          1.10658,
+          1.10607
+        ],
         "target": [
           "CH426",
           2
@@ -373,6 +408,10 @@
         ],
         "pass": true,
         "bad": {
+          "forceFirst": [
+            "CH859",
+            1
+          ],
           "lastWriteWins": [
             "CH859",
             1
@@ -394,6 +433,10 @@
           "D",
           "T"
         ],
+        "scores": [
+          1.093592,
+          1.039316
+        ],
         "target": [
           "CH426",
           1
@@ -404,6 +447,10 @@
         ],
         "pass": true,
         "bad": {
+          "forceFirst": [
+            "CH426",
+            1
+          ],
           "lastWriteWins": [
             "CH859",
             2
@@ -446,6 +493,13 @@
           "s2",
           "s3"
         ]
+      },
+      "bestScoreThreshold": {
+        "correct": 3,
+        "misses": [
+          "s1"
+        ],
+        "threshold": 1.134983
       }
     },
     "tests": [
@@ -455,6 +509,10 @@
         "ranked": [
           "P",
           "S"
+        ],
+        "scores": [
+          0.997107,
+          0.916633
         ],
         "target": [
           "WH231",
@@ -487,6 +545,10 @@
           "P",
           "S"
         ],
+        "scores": [
+          1.056433,
+          0.902629
+        ],
         "target": [
           "UNKNOWN",
           0
@@ -517,6 +579,10 @@
         "ranked": [
           "P",
           "S"
+        ],
+        "scores": [
+          1.109567,
+          0.887461
         ],
         "target": [
           "UNKNOWN",
@@ -549,6 +615,10 @@
           "P",
           "S"
         ],
+        "scores": [
+          1.134983,
+          0.865363
+        ],
         "target": [
           "WH947",
           1
@@ -579,6 +649,26 @@
     "abstainCorrect": 2
   },
   "R1": {
+    "coverage": {
+      "total": 6,
+      "verifiedCount": 2,
+      "unverifiedCount": 4,
+      "verified": [
+        "sum_per_sku",
+        "output_format_sorted"
+      ],
+      "unverified": [
+        "latest_rev_per_line",
+        "drop_cancelled",
+        "row_shortage",
+        "keep_valid_zero"
+      ],
+      "failed": [],
+      "legacyStatus": "passed",
+      "legacyScore": 1,
+      "pass": false,
+      "verdict": "BLOCKED_UNVERIFIED"
+    },
     "row": {
       "method": "row",
       "pass": true,
